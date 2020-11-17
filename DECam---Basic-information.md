@@ -61,8 +61,8 @@
 	- The star flat calibrations, one per filter, is a master calibration created outside of the CP. It is produced from many dithered exposures of a modestly dense stellar field taken as part of a separate calibration program.
 - Fringe Calibrations
 - Illumination Calibrations
-	- Grouped by filter, are derived from run datasets when the exposures are sufficiently numerous, dithered, and unaffected by large sources.
+	- Grouped by the filter are derived from run datasets when the exposures are sufficiently numerous, dithered, and unaffected by large sources.
 
 #### Data Products
 
-- There are currently four classes of data products: calibrations, instrumentally calibrated single exposures (non-remapped and remapped), and stacked (two version of background subtraction). Each of these consist of the basic image flux data plus various ancillary files associated with the flux data. The current ancillary file types are data quality, weight, and coverage/exposure maps.
+- There are currently four classes of data products: calibrations, instrumentally calibrated single exposures (non-remapped and remapped), and stacked (two versions of background subtraction). Each of these consists of the basic image flux data plus various ancillary files associated with the flux data. The current ancillary file types are data quality, weight, and coverage/exposure maps.
