@@ -9,3 +9,4 @@ Welcome to the caterpillar wiki! Here we will discuss the data reduction and ana
 ## Merian data reduction pipeline (`caterpillar`)
 
 - [`caterpillar`: Basic structure and design](https://github.com/MerianSurvey/caterpillar/wiki/Basic-Design-of-the-Caterpillar-Pipeline)
+- [Astrometric Calibration](https://github.com/MerianSurvey/caterpillar/wiki/Astrometric-Calibration-for-the-Merian-Survey)
